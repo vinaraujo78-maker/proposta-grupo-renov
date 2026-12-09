@@ -162,3 +162,28 @@ p{color:var(--muted);margin:.85rem 0 0}
 @media(prefers-reduced-motion:reduce){.reveal-piece{transition:none}.button-arrow,.scroll-chevrons path{animation:none}}
 .counteroffer{border-color:#805ca3;background:linear-gradient(110deg,#261d38,var(--panel))}
 .counteroffer-link{display:inline-flex;align-items:center;gap:.55rem;min-height:48px;margin-top:.65rem;color:var(--orange);font-weight:700}
+.hero-copy,.hero-layout>div:first-child{position:relative}
+.hero .eyebrow strong{display:block;font-size:clamp(1.25rem,4vw,2rem);letter-spacing:.025em;color:var(--ink);margin-top:.3rem}
+.hero .intro strong,.deadline p strong{color:var(--ink)}
+.hero .button{min-height:56px;gap:.9rem}
+.hero .button .scroll-chevrons{width:26px;height:26px}
+.hero .scroll-cue{position:static;transform:none;display:flex;width:max-content;margin:1.25rem 0 0;gap:.35rem;color:#ffc3a3;font-size:.9rem}
+.hero .scroll-cue .scroll-chevrons{width:42px;height:42px}
+.hero .scroll-chevrons{fill:none;stroke:currentColor;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}
+.funnel li:nth-child(n){width:var(--funnel-width,100%);grid-template-columns:1fr;text-align:center;justify-items:center;gap:.3rem;padding:.65rem max(.55rem,6%);border:0;border-radius:0;clip-path:polygon(0 0,100% 0,96% 100%,4% 100%);background:linear-gradient(110deg,#372548,#56376e)}
+.funnel li:nth-child(n)::before{grid-row:auto;width:1.5rem;height:1.5rem}
+.funnel li:nth-child(n)::after{content:none}
+.funnel li:nth-child(n) span{grid-column:auto}
+.funnel li:nth-child(2){--funnel-width:92%}
+.funnel li:nth-child(3){--funnel-width:84%}
+.funnel li:nth-child(4){--funnel-width:76%;background:linear-gradient(110deg,#58304b,#75465e)}
+.deadline{background:linear-gradient(115deg,#38203b,#211828);border-color:#fe945f;padding:clamp(1.5rem,4vw,2.65rem)}
+.deadline .deadline-number{font-size:clamp(3.45rem,8vw,6rem)}
+.deadline p strong{font-size:inherit;letter-spacing:normal;line-height:inherit;white-space:normal}
+@media(max-width:690px){
+ .hero-layout{padding-block:0 2rem;gap:0}
+ .hero-layout>div:first-child{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-block:2rem}
+ .hero .button{margin-inline:auto}
+ .hero .scroll-cue{margin:1.4rem auto 0}
+ .funnel li:nth-child(n){padding-inline:.9rem}
+}
