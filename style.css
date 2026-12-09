@@ -40,7 +40,7 @@ p{color:var(--muted);margin:.85rem 0 0}
 .amount{color:var(--ink);font-size:clamp(1.85rem,3vw,2.75rem);letter-spacing:-.05em;font-weight:780;margin-top:1.25rem;white-space:nowrap;line-height:1}
 .period{font-size:.87rem;color:var(--orange);font-weight:700}
 .deadline{display:flex;gap:clamp(1rem,5vw,3rem);align-items:center;margin-top:1rem}
-.deadline strong{color:var(--orange);font-size:clamp(2rem,5vw,4rem);line-height:1;white-space:nowrap;letter-spacing:-.055em}
+.deadline>.deadline-number{color:var(--orange);line-height:1;letter-spacing:-.055em}
 .closing{background:radial-gradient(ellipse at 25% 120%,#4b2781,transparent 75%),#21152f;border-block:1px solid var(--line)}
 .closing .button{margin-top:1.3rem}
 .reveal{transition:opacity .55s ease,transform .55s ease}
@@ -177,7 +177,7 @@ p{color:var(--muted);margin:.85rem 0 0}
 .funnel li:nth-child(4){--funnel-width:76%;background:linear-gradient(110deg,#58304b,#75465e)}
 .deadline{background:linear-gradient(115deg,#38203b,#211828);border-color:#fe945f;padding:clamp(1.5rem,4vw,2.65rem)}
 .deadline .deadline-number{font-size:clamp(3.45rem,8vw,6rem)}
-.deadline p strong{font-size:inherit;letter-spacing:normal;line-height:inherit;white-space:normal}
+.deadline>div{min-width:0;max-width:100%}.deadline p{overflow-wrap:break-word}
 @media(max-width:690px){
  .hero-layout{padding-block:0 2rem;gap:0}
  .hero-layout>div:first-child{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-block:2rem}
